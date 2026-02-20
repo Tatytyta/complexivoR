@@ -1,0 +1,6 @@
+{
+  "extends": "expo/tsconfaig.base",
+  "compilerOptions": {
+    "strict": true
+  }
+}
